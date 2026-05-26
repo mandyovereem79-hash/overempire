@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #070706;
+  --color-ink-elevated: #0f0e0c;
+  --color-ink-muted: #161513;
+  --color-cream: #ede9df;
+  --color-cream-muted: #9e9890;
+  --color-cream-faint: #6b665f;
+  --color-bronze: #a68b5c;
+  --color-bronze-dim: #6e5a3a;
+  --color-accent: #8f4a44;
+  --color-line: rgba(237, 233, 223, 0.08);
+  --color-line-strong: rgba(166, 139, 92, 0.28);
+
+  --font-family-display: var(--font-newsreader), "Times New Roman", serif;
+  --font-family-body: var(--font-ibm), system-ui, sans-serif;
+
+  --text-display-xl: clamp(2.75rem, 6vw, 4.75rem);
+  --text-display-lg: clamp(2rem, 4vw, 3.25rem);
+  --text-display-md: clamp(1.5rem, 2.5vw, 2.125rem);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
+  font-family: var(--font-family-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(166, 139, 92, 0.28);
+  color: var(--color-cream);
+}
+
+/* Editorial type utilities */
+.text-kicker {
+  font-family: var(--font-family-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-cream-faint);
+}
+
+.text-lead {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: var(--color-cream-muted);
+}
+
+.text-body-muted {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-cream-muted);
+}
+
+.font-display {
+  font-family: var(--font-family-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.rule-h {
+  height: 1px;
+  background: var(--color-line);
+  border: none;
+}
+
+.marginal {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--color-cream-faint);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
